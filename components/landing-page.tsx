@@ -1,4 +1,4 @@
-import { ArrowRight, Check, ChevronDown, CirclePlay, Home, Layers3, LockKeyhole, Search, Sparkles, Zap } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, CirclePlay, Layers3, LockKeyhole, Sparkles, Zap } from 'lucide-react'
 
 const features = [
   {
@@ -55,57 +55,53 @@ function WorkspacePreview() {
   )
 }
 
-function SideNavigation() {
+function Header() {
   return (
-    <aside className="side-navigation" aria-label="Site navigation">
+    <header className="site-header">
       <BrandMark />
-      <nav className="side-links">
-        <a className="side-link active" href="#top" aria-label="Home"><Home size={21} strokeWidth={2.2} /><span>Home</span></a>
-        <a className="side-link" href="#features" aria-label="Why Simple"><Search size={21} /><span>Why Simple</span></a>
-        <a className="side-link" href="#how-it-works" aria-label="How it works"><CirclePlay size={21} /><span>How it works</span></a>
+      <nav className="header-links" aria-label="Main navigation">
+        <a href="#features">Why Simple</a>
+        <a href="#how-it-works">How it works</a>
       </nav>
-      <a className="button nav-cta" href="#get-started">Get started</a>
-      <div className="side-profile"><div className="avatar">S</div><div><b>Simple</b><small>Space for what matters</small></div></div>
-    </aside>
+      <div className="header-actions">
+        <a className="header-sign-in" href="#footer">Sign in</a>
+        <a className="button button-small" href="#get-started">Get started <ArrowRight size={15} aria-hidden="true" /></a>
+      </div>
+    </header>
   )
 }
 
 export function LandingPage() {
   return (
-    <main className="landing-shell" id="top">
-      <SideNavigation />
-      <div className="feed-column">
-        <header className="feed-header">
-          <span>Simple</span>
-          <a className="header-sign-in" href="#footer">Sign in</a>
-        </header>
-        <section className="hero" aria-labelledby="hero-title">
-          <div className="hero-content">
-            <div className="eyebrow"><span className="eyebrow-dot" /> A calmer way to get things done</div>
-            <h1 id="hero-title">Make room for<br /><span>what matters.</span></h1>
-            <p className="hero-description">Your work, your plans, your thoughts — all together in one refreshingly simple place. Less juggling. More doing.</p>
-            <div className="hero-actions"><a className="button" href="#get-started">Try Simple for free <ArrowRight size={18} aria-hidden="true" /></a><a className="watch-link" href="#how-it-works"><CirclePlay size={20} aria-hidden="true" /> See how it works</a></div>
-            <div className="hero-note"><span className="check-badge"><Check size={12} aria-hidden="true" /></span> Free to start <span className="note-divider">·</span> No credit card required</div>
-          </div>
-          <div className="hero-visual"><WorkspacePreview /></div>
-          <div className="hero-bottom"><span>MADE FOR YOUR EVERYDAY</span><span>Less noise. More clarity.</span></div>
-        </section>
+    <main className="landing-page" id="top">
+      <div className="hero-wrap">
+        <div className="hero-inner">
+          <Header />
+          <section className="hero" aria-labelledby="hero-title">
+            <div className="hero-content">
+              <a className="announcement" href="#features"><span className="announcement-dot" />A calmer way to get things done <ArrowRight size={14} aria-hidden="true" /></a>
+              <h1 id="hero-title">Make room for<br /><span>what matters.</span></h1>
+              <p className="hero-description">Your work, your plans, your thoughts — all together in one refreshingly simple place. Less juggling. More doing.</p>
+              <div className="hero-actions"><a className="button button-large" href="#get-started">Try Simple for free <ArrowRight size={18} aria-hidden="true" /></a><a className="watch-link" href="#how-it-works"><CirclePlay size={20} aria-hidden="true" /> See how it works</a></div>
+              <div className="hero-note"><span className="check-badge"><Check size={12} aria-hidden="true" /></span> Free to start <span className="note-divider">·</span> No credit card required</div>
+            </div>
+            <div className="hero-visual"><WorkspacePreview /></div>
+          </section>
+          <div className="hero-footnote"><span>MADE FOR YOUR EVERYDAY</span><span>Less noise. More clarity.</span></div>
+        </div>
+      </div>
 
-        <section className="features-section" id="features" aria-labelledby="features-title">
+      <section className="features-section" id="features" aria-labelledby="features-title">
+        <div className="section-inner">
           <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> A little more breathing room</div><h2 id="features-title">Simple feels different.</h2><p>All the useful things you need. None of the extra noise you don’t.</p></div>
           <div className="feature-list">{features.map(({ icon: Icon, title, description }) => <article className="feature" key={title}><span className="feature-icon"><Icon size={20} strokeWidth={1.8} aria-hidden="true" /></span><div className="feature-copy"><h3>{title}</h3><p>{description}</p><a href="#get-started">Explore <ArrowRight size={14} aria-hidden="true" /></a></div></article>)}</div>
-        </section>
+        </div>
+      </section>
 
-        <section className="closing-section" id="how-it-works">
-          <div className="closing-copy"><div className="eyebrow"><span className="eyebrow-dot" /> A fresh start, whenever you need it</div><h2>Good things happen when it gets <span>simple.</span></h2><p>Start with a little more clarity today.</p></div><a className="button" id="get-started" href="mailto:hello@simple.example">Get started for free <ArrowRight size={18} aria-hidden="true" /></a>
-        </section>
-        <footer className="site-footer" id="footer"><BrandMark /><span>© 2025 Simple. Make space for what matters.</span><a href="#top">Back to top ↑</a></footer>
-      </div>
-      <aside className="right-rail" aria-label="About Simple">
-        <section className="rail-panel"><h2>A little less noise.</h2><p>One calm space for everything you want to move forward.</p><a href="#features">Explore what&apos;s inside <ArrowRight size={14} aria-hidden="true" /></a></section>
-        <section className="rail-panel rail-note"><div className="eyebrow"><span className="eyebrow-dot" /> SIMPLE BY DESIGN</div><p>Your work stays yours. Private by default, secure by design, and always easy to take with you.</p></section>
-        <div className="rail-footer"><a href="#footer">About</a><a href="#footer">Privacy</a><span>© 2025 Simple</span></div>
-      </aside>
+      <section className="closing-section" id="how-it-works">
+        <div className="closing-inner"><div className="closing-copy"><div className="eyebrow"><span className="eyebrow-dot" /> A fresh start, whenever you need it</div><h2>Good things happen when it gets <span>simple.</span></h2><p>Start with a little more clarity today.</p></div><a className="button button-large" id="get-started" href="mailto:hello@simple.example">Get started for free <ArrowRight size={18} aria-hidden="true" /></a></div>
+      </section>
+      <footer className="site-footer" id="footer"><div className="footer-inner"><BrandMark /><span>© 2025 Simple. Make space for what matters.</span><a href="#top">Back to top ↑</a></div></footer>
     </main>
   )
 }
