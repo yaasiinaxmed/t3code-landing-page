@@ -41,9 +41,9 @@ function WorkspacePreview() {
       </div>
       <div className="workspace-main">
         <div className="workspace-top"><span>Monday, October 21</span><div className="top-avatar">A</div></div>
-        <div className="greeting">Good morning, Alex <span aria-hidden="true">✳</span></div>
+        <div className="greeting">Good morning, Alex <Sparkles size={15} aria-hidden="true" /></div>
         <p className="workspace-subtitle">A little progress goes a long way.</p>
-        <div className="overview-row"><div><strong>Today</strong><span>3 things to focus on</span></div><button type="button" className="add-task">＋ Add a task</button></div>
+        <div className="overview-row"><div><strong>Today</strong><span>3 things to focus on</span></div><button type="button" className="add-task"><span aria-hidden="true">+</span> Add a task</button></div>
         <div className="task-list">
           <div className="task-item"><span className="task-check"><Check size={13} /></span><div><b>Plan the week ahead</b><small>Personal · Today</small></div><span className="task-tag orange-tag">Planning</span></div>
           <div className="task-item"><span className="task-check" /><div><b>Send the project update</b><small>Website refresh · Today</small></div><span className="task-tag blue-tag">Work</span></div>
