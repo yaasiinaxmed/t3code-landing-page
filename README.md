@@ -26,6 +26,8 @@ Built just for fun, and to test **Claude Opus 5.6**.
 
 I wanted to see how closely Claude Opus 5.6 could recreate a polished, animation-heavy landing page. I gave it a screen recording of t3.codes, and it used the video and the site's open-source code to rebuild the page in Next.js and React.
 
+It was also a test for [SkillLens](https://skilllens.yasinahmed.xyz), a browser extension I made. SkillLens captures a website's colors, typography and layout, and turns them into a design skill (`SKILL.md`) that AI coding agents can follow. I used it to generate a skill from the T3 Code design for this project.
+
 ## Highlights
 
 - **Logos with real physics.** They float in the hero, fall when you scroll, and bounce off the letters. Drag them, throw them, or scroll back up to send them home.
