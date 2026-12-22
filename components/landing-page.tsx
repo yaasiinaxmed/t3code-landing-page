@@ -41,7 +41,7 @@ function WorkspacePreview() {
       </div>
       <div className="workspace-main">
         <div className="workspace-top"><span>Monday, October 21</span><div className="top-avatar">A</div></div>
-        <div className="greeting">Good morning, Alex <Sparkles size={15} aria-hidden="true" /></div>
+        <div className="greeting"><span>Good morning, Alex</span><Sparkles size={15} aria-hidden="true" /></div>
         <p className="workspace-subtitle">A little progress goes a long way.</p>
         <div className="overview-row"><div><strong>Today</strong><span>3 things to focus on</span></div><button type="button" className="add-task"><span aria-hidden="true">+</span> Add a task</button></div>
         <div className="task-list">
@@ -79,7 +79,7 @@ export function LandingPage() {
             <div className="hero-actions"><a className="button" href="#get-started">Try Simple for free <ArrowRight size={18} /></a><a className="watch-link" href="#how-it-works"><CirclePlay size={20} /> See how it works</a></div>
             <div className="hero-note"><span className="check-badge"><Check size={13} /></span> Free to start <span className="note-divider">·</span> No credit card required</div>
           </div>
-          <div className="hero-visual"><WorkspacePreview /><div className="float-note"><span className="float-spark">✳</span><span><b>Small steps add up</b><small>You’re making great progress.</small></span></div></div>
+          <div className="hero-visual"><WorkspacePreview /><div className="float-note"><span className="float-spark"><Sparkles size={17} aria-hidden="true" /></span><span><b>Small steps add up</b><small>You’re making great progress.</small></span></div></div>
         </div>
         <div className="hero-bottom"><span>MADE FOR YOUR EVERYDAY</span><span className="bottom-line" /><span>Less noise. More clarity.</span></div>
       </section>
