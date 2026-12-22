@@ -73,24 +73,24 @@ export function LandingPage() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-inner">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-dot" /> A calmer way to get things done</div>
+            <div className="eyebrow font-mono"><span className="eyebrow-dot" /> A calmer way to get things done</div>
             <h1 id="hero-title">Make room for<br /><span>what matters.</span></h1>
             <p className="hero-description">Your work, your plans, your thoughts — all together in one refreshingly simple place. Less juggling. More doing.</p>
             <div className="hero-actions"><a className="button" href="#get-started">Try Simple for free <ArrowRight size={18} /></a><a className="watch-link" href="#how-it-works"><CirclePlay size={20} /> See how it works</a></div>
             <div className="hero-note"><span className="check-badge"><Check size={13} /></span> Free to start <span className="note-divider">·</span> No credit card required</div>
           </div>
-          <div className="hero-visual"><WorkspacePreview /><div className="float-note"><span className="float-spark"><Sparkles size={17} aria-hidden="true" /></span><span><b>Small steps add up</b><small>You’re making great progress.</small></span></div></div>
+          <div className="hero-visual"><WorkspacePreview /></div>
         </div>
         <div className="hero-bottom"><span>MADE FOR YOUR EVERYDAY</span><span className="bottom-line" /><span>Less noise. More clarity.</span></div>
       </section>
 
       <section className="features-section" id="features" aria-labelledby="features-title">
-        <div className="section-heading"><div className="eyebrow"><span className="eyebrow-dot" /> A little more breathing room</div><h2 id="features-title">Simple feels different.</h2><p>All the useful things you need. None of the extra noise you don’t.</p></div>
+        <div className="section-heading"><div className="eyebrow font-mono"><span className="eyebrow-dot" /> A little more breathing room</div><h2 id="features-title">Simple feels different.</h2><p>All the useful things you need. None of the extra noise you don’t.</p></div>
         <div className="feature-grid">{features.map(({ icon: Icon, title, description }) => <article className="feature" key={title}><span className="feature-icon"><Icon size={22} strokeWidth={1.8} /></span><h3>{title}</h3><p>{description}</p><a href="#get-started">Explore <ArrowRight size={14} /></a></article>)}</div>
       </section>
 
       <section className="closing-section" id="how-it-works">
-        <div className="closing-inner"><div><div className="eyebrow"><span className="eyebrow-dot" /> A fresh start, whenever you need it</div><h2>Good things happen<br />when it gets <span>simple.</span></h2></div><a className="button" id="get-started" href="mailto:hello@simple.example">Get started for free <ArrowRight size={18} /></a></div>
+        <div className="closing-inner"><div><div className="eyebrow font-mono"><span className="eyebrow-dot" /> A fresh start, whenever you need it</div><h2>Good things happen<br />when it gets <span>simple.</span></h2></div><a className="button" id="get-started" href="mailto:hello@simple.example">Get started for free <ArrowRight size={18} /></a></div>
       </section>
       <footer className="site-footer" id="footer"><BrandMark /><span>© 2025 Simple. Make space for what matters.</span><a href="#top">Back to top ↑</a></footer>
     </main>
