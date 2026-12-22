@@ -3,25 +3,16 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Simple — Make room for what matters',
-  description: 'Your work, plans, and thoughts together in one refreshingly simple place. Less juggling. More doing.',
-  generator: 'v0.app',
+  title: 'T3 Code | The best way to manage your agents',
+  description: 'The open-source control plane for coding agents. Orchestrate Claude Code, Codex, Antigravity, OpenCode, Grok Build, and Muse Code from one surface. Bring your own subscription. Fork the whole thing.',
+  generator: 'T3 Code',
   icons: {
     icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
+      { url: '/t3/favicon.ico' },
+      { url: '/t3/favicon-32x32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/t3/favicon-16x16.png', type: 'image/png', sizes: '16x16' },
     ],
-    apple: '/apple-icon.png',
+    apple: '/t3/apple-touch-icon.png',
   },
 }
 
